@@ -2,14 +2,14 @@
 title: Xmas lecture
 ---
 
-# **X'mas Lecture by Prof. David LEITNER** <br> **Predicting energy flow in proteins in terms of structural and dynamic features**
+# **Prof. David LEITNER** <br> **Predicting energy flow in proteins in terms of structural and dynamic features**
 
 <!--{% include figure.html img="eye-catch-sample.png" alt="intro image here" caption="Symposium '27" width="75%" %}-->
-{% include figure.html img="eye-catch-sample.png" alt="intro image here" caption="Symposium '27" width="60%" %}
+{% include figure.html img="eye-catch-sample.png" alt="intro image here" caption="X'mas lecture '26" width="60%" %}
 
 ### **DATE: Monday, December 21, 2026**
 
-### **TIME: 16:30~
+### **TIME: 16:30~**
 
 ### **VENUE: Room# 506, Science Hall., Nagoya Univ.**
 
@@ -17,7 +17,7 @@ title: Xmas lecture
 
 *Add your workshop abstract here!* -->
 
-*Energy transport in biomolecules contributes to function in many ways, including
+<small>*Energy transport in biomolecules contributes to function in many ways, including
 mediating chemical reaction dynamics and enzyme catalysis. The flow of vibrational
 energy in proteins is influenced both by protein structure and structural fluctuations.
 Computational data for rates of energy transfer across non-covalent contacts and through
@@ -30,7 +30,7 @@ structural model with appropriately chosen physical features can predict rates o
 transfer about as well as models incorporating both structural and dynamic features due
 to correlations between structural fluctuations and structure. We see that energy flow in
 GPCRs and likely other proteins can be predicted quite well using relatively simple ML
-models trained with structural information.
+models trained with structural information.</small>
 
 <br>
 #### **Co-organized by: Institute for Advanced Study, Nagoya University**
