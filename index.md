@@ -17,20 +17,7 @@ title: Xmas lecture
 
 *Add your workshop abstract here!* -->
 
-<small> *Energy transport in biomolecules contributes to function in many ways, including
-mediating chemical reaction dynamics and enzyme catalysis. The flow of vibrational
-energy in proteins is influenced both by protein structure and structural fluctuations.
-Computational data for rates of energy transfer across non-covalent contacts and through
-the main chain of a G protein-coupled receptor (GPCR) and several mutants have been
-used to train machine learning (ML) models that account for specific structural and
-dynamic features. Two ML models, one including only structural features and a second
-including structural and dynamic properties, reveal that conformational fluctuations play
-a substantial role in energy transfer across non-covalent contacts. Nevertheless, a
-structural model with appropriately chosen physical features can predict rates of energy
-transfer about as well as models incorporating both structural and dynamic features due
-to correlations between structural fluctuations and structure. We see that energy flow in
-GPCRs and likely other proteins can be predicted quite well using relatively simple ML
-models trained with structural information. </small>
+<small> *Energy transport in biomolecules contributes to function in many ways, including mediating chemical reaction dynamics and enzyme catalysis. The flow of vibrational energy in proteins is influenced both by protein structure and structural fluctuations. Computational data for rates of energy transfer across non-covalent contacts and through the main chain of a G protein-coupled receptor (GPCR) and several mutants have been used to train machine learning (ML) models that account for specific structural and dynamic features. Two ML models, one including only structural features and a second including structural and dynamic properties, reveal that conformational fluctuations play a substantial role in energy transfer across non-covalent contacts. Nevertheless, a structural model with appropriately chosen physical features can predict rates of energy transfer about as well as models incorporating both structural and dynamic features due to correlations between structural fluctuations and structure. We see that energy flow in GPCRs and likely other proteins can be predicted quite well using relatively simple ML models trained with structural information. </small>
 
 <br>
 #### **Co-organized by: Institute for Advanced Study, Nagoya University**
