@@ -3,7 +3,7 @@ title: Registration
 nav: true
 ---
 
-# [Registration/Abstract submission form](https://forms.gle/neETiCD3tE2gEiNBA)
+# Under construction
 
 <!--
 # Workshop Prep
