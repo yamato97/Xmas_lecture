@@ -3,7 +3,15 @@ title: Access
 nav: true
 ---
 
-# Under construction
+# Access information
+### Place: Room# 506, Science Hall (Rigakukan).
+
+{% include figure.html img="ScienceHall.png" alt="intro image here" caption="from subway sta. to venue" width="75%" %}
+
+### Transportation
+
+[To Nagoya University, Higashiyama campus](https://www.phys.nagoya-u.ac.jp/en/about/access.html)
+
 
 <!--
 # Introduction
