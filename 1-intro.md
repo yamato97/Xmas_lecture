@@ -4,7 +4,7 @@ nav: true
 ---
 
 # Access information
-### Place: Room# 506, Science Hall (Rigakukan).
+### Place: Room# 506 (5th floor), Science Hall (Rigakukan).
 
 {% include figure.html img="ScienceHall.png" alt="intro image here" caption="from subway sta. to venue" width="75%" %}
 
