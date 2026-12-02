@@ -3,7 +3,7 @@ title: Registration
 nav: true
 ---
 
-# Under construction
+# [Registration form (optional)](https://forms.gle/TZ3Sk2SZT67KnFQC6)
 
 <!--
 # Workshop Prep
